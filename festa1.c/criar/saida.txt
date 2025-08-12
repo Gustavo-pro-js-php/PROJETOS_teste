@@ -1,0 +1,9 @@
+Quantidade total de convidados: 6
+
+Relatório dos custos
+
+Carne: 9.00Kilos
+Bebidas: 12.00Litros
+Aluguel: 300.00$
+Banda: 420.00$
+total em reais somados com aluguel e Banda: 720.00$

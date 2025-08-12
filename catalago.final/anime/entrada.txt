@@ -1,0 +1,15 @@
+Número do episódio: 9
+Nome: goku
+Resumo: ele é bom
+Data de visualização: 10/2/2009
+
+Número do episódio: 2
+Nome: one pice
+Resumo: ele revive
+Data de visualização: 2/3/2007
+
+Número do episódio: 8
+Nome: saitama
+Resumo: ele é muito forte
+Data de visualização: 10/2/2008
+

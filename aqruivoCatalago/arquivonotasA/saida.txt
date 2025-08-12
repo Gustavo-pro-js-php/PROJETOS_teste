@@ -1,0 +1,24 @@
+Quantidade total de medicamento: 16
+
+Relatório
+
+animal: gato
+medicamento: Analgesico
+medicamento: imgeção
+medicamento: penecilina
+medicamento: bandagem
+animal: cavalo
+medicamento: ingeção
+medicamento: calmante
+medicamento: soro
+medicamento: agulha
+animal: cao
+medicamento: ingeção
+medicamento: calmante
+medicamento: seringa
+medicamento: vermifigo
+animal: pombo
+medicamento: ingeção
+medicamento: calmante
+medicamento: seringa
+medicamento: remedio_de_verme
